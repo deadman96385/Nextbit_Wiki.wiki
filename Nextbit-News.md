@@ -1,1 +1,1 @@
-Nextbit launches a [Kickstarter campiagn](https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone) for the robin
+Sept, 2015 Nextbit launches a [Kickstarter campiagn](https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone) for the robin
