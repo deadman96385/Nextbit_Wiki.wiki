@@ -1,26 +1,26 @@
 # FAQ for Nextbit's Robin
 
-###### Where will Robin be available?
+##### Where will Robin be available?
 
 > Robin will ship to: US, UK, Canada, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Iceland, India, Japan, Norway, Switzerland, Hong Kong, Indonesia, Malaysia, Singapore, Thailand, Taiwan, Australia and New Zealand.
 
 >At Nextbit they're working hard to make Robin more widely available—stay tuned.
 
-###### What mobile networks will support Robin?
+##### What mobile networks will support Robin?
 
 > Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to, though mobile supported networks vary by locations.
 
 >In the US, Nexbit works with T-Mobile and AT&T. There's a Verizon compatible version available you can get as well (out of stock at kickstarter).
 
-###### What warranties apply to the phone?
+##### What warranties apply to the phone?
 
 > Robin is covered by a 1-year warranty, that covers everything except physical damage (manufacturing defects)
 
-###### Will rooting or flashing another ROM void my warranty?
+##### Will rooting or flashing another ROM void my warranty?
 
 > Nope. As Robin comes with a unlocked bootloader and open source drivers, you can load Cyanogen or your favourite ROM and Nextbit will still cover your phone.
 
-###### What will happen when Nextbit reach their goal at KS? 
+##### What will happen when Nextbit reach their goal at KS? 
 
 > When we reach our goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends in October 1, 2015)
 > After the campaign is over, we will keep building the foundations of an awesome community for fans and future users. We will engage with you online and offline - stay in touch :)
@@ -29,4 +29,34 @@
 - If we reach $1M, a Quick Charger will be added to the package. **Done!** :+1:
 - If we reach $1.25M, a T-shirt will be added to the package
 - If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB 
-###### 
+
+##### Will uploads/downloads to/from the cloud drain my battery or data plan?
+
+> No if you don't want it to. By default, Robin is configured to only back up data and less used apps when you are plugged into a power source and connected to WiFi.
+
+> Robin is prepared to not to consume extra battery and data, but you can change Online storage settings depending on your needs.
+
+##### Does Robin record in 4K video?
+
+> Yep! Although there was some confusion in the beginning, Robin is able to record 4K video!
+
+##### Can I get root access?
+
+> As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
+
+##### How long will you be supporting Robin (Android updates, security patches...)?
+
+> Nowadays, the plan is to offer support for at least 2 years.
+
+##### Can I use my own machine as cloud?
+
+> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use cloud to let you exceed all of the specs of your device, it doesn't have to be our cloud!
+
+##### What about cloud security?
+
+> We use Google Auth for your login in our cloud, so we will never store your password, and it offers the two factor authentication too.
+
+##### How will the cloud integration "play nice" with the other ROMs?
+> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
+
+#####
