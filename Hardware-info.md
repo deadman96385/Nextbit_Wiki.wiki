@@ -5,6 +5,7 @@
 | Ram      | 3gb's |
 | On-board storage      | 32gb's |
 | Online storage      | 100gb's* |
+| 64-bit Kernel and Rom | Yes|
 | Screen      |5.2” IPS LCD 1080p, Gorilla Glass 4 |
 | Rear-Facing Camera      | 13MP with phase detection autofocus, dual tone flash  |
 | Front-Facing Camera      | 5MP |
