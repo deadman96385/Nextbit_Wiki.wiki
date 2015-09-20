@@ -2,12 +2,12 @@
 | ------------- |:---------------------------------------------------:|
 | CPU      | Qualcomm® Snapdragon™ 808 |
 | GPU      | Qualcomm® Adreno™ 418 GPU |
-| Ram      | 3gb's |
-| On-board storage      | 32gb's |
-| Online storage      | 100gb's* |
+| Ram      | 3gb |
+| On-board storage      | 32gb |
+| Online storage      | 100gb* |
 | 64-bit Kernel and Rom | Yes|
 | Screen      |5.2” IPS LCD 1080p, Gorilla Glass 4 |
-| Rear-Facing Camera      | 13MP with phase detection autofocus, dual tone flash  |
+| Rear-Facing Camera      | 13MP with PDAF, dual tone flash  |
 | Front-Facing Camera      | 5MP |
 | Battery |2680 mAh |
 | Speakers |Dual front facing stereo speakers and dual amplifiers |
