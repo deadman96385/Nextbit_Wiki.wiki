@@ -19,6 +19,7 @@
 | Dimensions |149mm x 72mm x 7mm |
 | Weight: Approx. |150g |
 | USA Carrier Support |T-Mobile, AT&T, Verizon**|
+| Unlocked | Yes |
 | GSM frequency's | GSM 850/900/1800/1900|
 | WCDMA frequency's | 850/900/1800/1900/2100
 | LTE Band's | 1/2/3/4/5/7/8/12/17/20/28
