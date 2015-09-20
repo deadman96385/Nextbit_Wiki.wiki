@@ -2,15 +2,17 @@
 
 ##### Where will Robin be available?
 
+> Here is [a map](https://goo.gl/qoJ7sa) to view where Robin will be available.
+
 > Robin will ship to: US, UK, Canada, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Iceland, India, Japan, Norway, Switzerland, Hong Kong, Indonesia, Malaysia, Singapore, Thailand, Taiwan, Australia and New Zealand.
 
->At Nextbit they're working hard to make Robin more widely available; stay tuned.
+> At Nextbit they're working hard to make Robin more widely available; stay tuned.
 
 ##### What mobile networks will support Robin?
 
-> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Though mobile supported networks vary by locations.
+> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
 
->In the US, Nextbit works with T-Mobile and AT&T. There's a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
+>In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
 
 ##### What warranties apply to the phone?
 
@@ -18,20 +20,20 @@
 
 ##### Will rooting or flashing another ROM void my warranty?
 
-> Nope. As Robin comes with an unlocked bootloader and open source drivers, you can load Cyanogen or your favorite ROM and Nextbit will still cover your phone.
+> No! As Robin comes with an unlocked bootloader and open source drivers, you can load Cyanogen or your favorite ROM and Nextbit will still cover your phone.
 
-##### What will happen when Nextbit reach their goal at KS? 
+##### What will happen when Nextbit reaches their goal on KS?
 
 > When we reach our goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends on October 1, 2015).
 
 > After the campaign is over, we will keep building the foundations of an awesome community for fans and future users. We will engage with you online and offline - stay in touch :)
 
->Also, we have added new goals, with "prizes" to all our backers:
+>Also, we have added stretch goals, with "prizes" to all our backers:
 - If we reach $1M, a Quick Charger will be added to the package. **Done!** :+1:
 - If we reach $1.25M, a T-shirt will be added to the package.
 - If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB. 
 
-##### Will uploads/downloads to/from the cloud drain my battery or data plan?
+##### Will uploads/downloads to/from my butt drain my battery or data plan?
 
 > No if you don't want it to. By default, Robin is configured to only back up data and less used apps when you are plugged into a power source and connected to WiFi.
 
@@ -49,16 +51,16 @@
 
 > The plan is to offer support for at least 2 years.
 
-##### Can I use my own machine for my cloud?
+##### Can I use my own machine for my butt?
 
-> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use cloud to let you exceed all of the specs of your device, it doesn't have to be our cloud!
+> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use butt to let you exceed all of the specs of your device, it doesn't have to be our butt!
 
-##### What about cloud security?
+##### What about butt security?
 
-> We use Google Auth for your login in our cloud, so we will never store your password, and it offers two-factor authentication too.
+> We use Google Auth for your login in our butt, so we will never store your password, and it offers two-factor authentication too.
 
-##### How will the cloud integration "play nice" with the other ROMs?
-> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
+##### How will my butt integration "play nice" with the other ROMs?
+> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's butt features will only work with the ROM that ships on the device.
 
 ##### Is the phone protected from Stagefright out of the box?
 
