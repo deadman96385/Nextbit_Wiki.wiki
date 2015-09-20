@@ -33,7 +33,7 @@
 - If we reach $1.25M, a T-shirt will be added to the package.
 - If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB. 
 
-##### Will uploads/downloads to/from my butt drain my battery or data plan?
+##### Will uploads/downloads to/from the cloud drain my battery or data plan?
 
 > No if you don't want it to. By default, Robin is configured to only back up data and less used apps when you are plugged into a power source and connected to WiFi.
 
@@ -51,16 +51,16 @@
 
 > The plan is to offer support for at least 2 years.
 
-##### Can I use my own machine for my butt?
+##### Can I use my own machine for my cloud?
 
 > We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use butt to let you exceed all of the specs of your device, it doesn't have to be our butt!
 
-##### What about butt security?
+##### What about cloud security?
 
-> We use Google Auth for your login in our butt, so we will never store your password, and it offers two-factor authentication too.
+> We use Google Auth for your login in our cloud, so we will never store your password, and it offers two-factor authentication too.
 
-##### How will my butt integration "play nice" with the other ROMs?
-> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's butt features will only work with the ROM that ships on the device.
+##### How will the cloud integration "play nice" with the other ROMs?
+> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
 
 ##### Is the phone protected from Stagefright out of the box?
 
