@@ -1,6 +1,6 @@
 **Sept 1, 2015** Nextbit launches a [Kickstarter campiagn](https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone) for the robin
 
-**Sept 2, 2015** Nextbit reaches its first stretch goal at Kickstarter ("KS"): $500.000
+**Sept 2, 2015** Nextbit reaches its first stretch goal at Kickstarter ("KS"): $500,000
 
 **Sept 16, 2015** Nextbit duplicate its stretch goal at KS: $1M, and now a free Quick charger will be given to all backers! More prizes if $1.25M and $1.5M!
 
