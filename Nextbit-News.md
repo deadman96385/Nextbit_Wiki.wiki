@@ -6,7 +6,7 @@
 
 **Sept 2, 2015** Nextbit reaches its first stretch goal at Kickstarter ("KS"): $500,000
 
-**Sept 16, 2015** Nextbit duplicate its stretch goal at KS: $1M, and now a free Quick charger will be given to all backers! More prizes if $1.25M and $1.5M!
+**Sept 16, 2015** Nextbit duplicate its stretch goal at KS: $1M, and now a free Quick charger will be given to all backers! if $1.25M is reached a free [midnight Nextbit shirt](http://s13.postimg.org/6q7s7fwrr/edd362d57589f3ef2841cb22edd592f4_original.jpg) will be included and at $1.5M all backers will get 129GB of cloud storage!
 
 **Sept 17, 2015** Now, Robin has a [Verizon compatible version](https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone/posts/1355999), nice news for US fans! (Out of stock) 
 
