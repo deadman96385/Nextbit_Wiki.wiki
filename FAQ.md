@@ -8,6 +8,24 @@
 
 > At Nextbit they're working hard to make Robin more widely available; stay tuned.
 
+##### What are Robin's specifications?
+
+> * Processor: Snapdragon 808
+* Memory: 3GB RAM / 32 GB onboard / 100 GB online 
+* Screen: 5.2” IPS LCD 1080p, Gorilla Glass 4
+* Rear Camera: 13MP with phase detection autofocus, dual tone flash 
+* Front camera: 5MP Battery: 2680 mAh
+* Dual front facing stereo speakers 
+* Fingerprint sensor 
+* NFC 
+* Quick charging 
+* Bluetooth 4.0 LE 
+* WiFi A/B/G/N/AC 
+* GSM 850/900/1800/1900 WCDMA 850/900/1800/1900/2100 LTE Bands 1/2/3/4/5/7/8/12/17/20/28
+* Dimensions: 149mm x 72mm x 7mm
+* Weight: Approx. 150g
+* GPS enabled﻿
+
 ##### What mobile networks will support Robin?
 
 > Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
