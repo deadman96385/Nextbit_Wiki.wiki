@@ -62,15 +62,15 @@
 ##### How will the cloud integration "play nice" with the other ROMs?
 > As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
 
-##### Is the phone protected from Stagefright out of the box?
+##### Is the phone protected from Stagefright vulnerability out of the box?
 
 > Yes.
 
 ##### How will warranty/customer service work?
 
-> First, you have 1 year warranty that covers manufacturing defects (already said above)
+> You will have 1 year warranty that covers manufacturing defects (already said above)
 
-> We will have three service centers in US, Europe and Asia.
+> There will have three service centers in US, Europe and Asia.
 
 ##### Does Robin have "Tap to wake" feature?
 
@@ -78,7 +78,7 @@
 
 ##### What about wireless battery charging?
 
-> Robin doesn´t have wireless charging, but does support Qualcomm Quickcharge 2.0, along with USB Type C.
+> Robin doesn´t have wireless charging, but does support Qualcomm Quick-Charge 2.0, along with USB Type C.
 
 ##### Does the Robin support Google FI?
 
