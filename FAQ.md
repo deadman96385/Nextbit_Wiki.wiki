@@ -80,4 +80,8 @@
 
 > Robin doesn´t have wireless charging, but does support Qualcomm Quickcharge 2.0, along with USB Type C.
 
+##### Does the Robin support Google FI?
+
+> The Robin does not support the US carrier Sprint so there will never be official support for it.
+
 ##### 
