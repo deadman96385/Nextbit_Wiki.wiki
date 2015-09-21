@@ -30,7 +30,7 @@
 
 >Also, we have added stretch goals, with "prizes" to all our backers:
 - If we reach $1M, a Quick Charger will be added to the package. **Done!** :+1:
-- If we reach $1.25M, a T-shirt will be added to the package.
+- If we reach $1.25M, a [T-Shirt](http://s13.postimg.org/6q7s7fwrr/edd362d57589f3ef2841cb22edd592f4_original.jpg) will be added to the package.
 - If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB. 
 
 ##### Will uploads/downloads to/from the cloud drain my battery or data plan?
