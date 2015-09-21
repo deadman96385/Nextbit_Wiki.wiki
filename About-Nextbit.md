@@ -3,5 +3,3 @@ Nextbit is a small startup based out of San Francisco, founded in October 2012, 
 The Nextbit team is formed by experienced workers. Some of them worked at Google when Android came to life. Others come from Motorola, HTC, 3LM, and the like. They are professionals who have helped form Android into what it is today. Now, they have come together in an attempt to again change the direction of mobile devices.
 
 They define themsleves as a "small band of rebels" who want to free people from the limits of today's mobile technology.
-
-WIP more to come
