@@ -20,7 +20,7 @@
 
 ##### Will rooting or flashing another ROM void my warranty?
 
-> No! As Robin comes with an unlocked bootloader and open source drivers, you can load Cyanogen or your favorite ROM and Nextbit will still cover your phone.
+> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
 
 ##### What will happen when Nextbit reaches their goal on KS?
 
