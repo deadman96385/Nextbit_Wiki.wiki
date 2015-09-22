@@ -52,7 +52,6 @@
 
 ##<a name="faq2"></a>Software-Questions
 
-***
 
 ##### What mobile networks will support Robin?
 
