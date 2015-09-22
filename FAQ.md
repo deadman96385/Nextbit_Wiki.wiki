@@ -118,11 +118,39 @@
 
 > The Robin does include a fingerprint sensor. It is located in the power button on the side of the device
 
+##### What processor does Robin have?
+
+> It has the Qualcomm® Snapdragon™ 808
+
+##### What GPU does Robin have?
+
+> It has the Qualcomm® Adreno™ 418 GPU
+
+##### Does the Robin have Gorilla Glass?
+
+> Yes it has Gorilla Glass 4
+
+##### How big is the battery on the Robin?
+
+> It has a 2680 mAh battery
+
+##### How big is the screen on the Robin
+
+> It is a 5.2” IPS LCD screen at 1080p
+
+##### How big are the camera's on the Robin?
+
+> The rear facing camera is 13MP, the front facing camera is 5MP
+
 ***
 
 
 ##<a name="faq4"></a>Mobile Network Questions
 
+
+##### What US Carriers does Robin Support
+
+> There are two versions of the Robin the first one supports GSM carriers which include T-Mobile and AT&T. The second one is a CDMA variant which supports Verizon.
 
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification?
 
