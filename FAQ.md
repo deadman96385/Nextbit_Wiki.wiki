@@ -16,8 +16,7 @@
 
 ##### What warranties apply to the phone?
 
-> Robin is covered by a 1-year warranty, that covers everything except physical damage (manufacturing defects)
-
+> Robin is covered by a 1-year warranty, that covers everything including manufacturing defects! The only thing it doesn't cover is physical damage 
 ##### Will rooting or flashing another ROM void my warranty?
 
 > No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
