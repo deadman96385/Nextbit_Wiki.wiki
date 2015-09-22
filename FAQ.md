@@ -8,10 +8,11 @@
 
 [Hardware Questions](#faq3)
 
+[Mobile Network Questions](#faq4)
 
 ***
 
-##<a name="faq1"></a>Nextbit-Company-Questions
+##<a name="faq1"></a>Nextbit Company Questions
 
 ##### Where will Robin be available?
 
@@ -47,10 +48,9 @@
 > There will have three service centers in US, Europe and Asia.
 
 
-
 ***
 
-##<a name="faq2"></a>Software-Questions
+##<a name="faq2"></a>Software Questions
 
 
 ##### What mobile networks will support Robin?
@@ -103,15 +103,12 @@
 
 ***
 
-##<a name="faq3"></a>Hardware-Questions
+##<a name="faq3"></a>Hardware Questions
+
 
 ##### Does Robin have wireless battery charging?
 
 > Robin doesn´t have wireless charging, but does support Qualcomm Quick-Charge 2.0, along with USB Type C.
-
-##### Does the Robin support Google FI?
-
-> The Robin does not support the US carrier Sprint so there will never be official support for it.
 
 ##### What is the actual camera sensor used for the rear-facing camera?
 
@@ -121,9 +118,18 @@
 
 > The Robin does include a fingerprint sensor. It is located in the power button on the side of the device
 
+***
+
+
+##<a name="faq4"></a>Mobile Network Questions
+
+
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification?
 
 > The Robin plans on certifying VoLTE for Band 12.
 
-##### 
+##### Does the Robin support Google FI?
+
+> The Robin does not support the US carrier Sprint so there will never be official support for it.
+
 ***
