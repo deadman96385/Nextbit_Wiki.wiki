@@ -89,3 +89,9 @@
 >The rear-facing camera houses a Samsung 3M2 ISOCELL CMOS 13MP f/2.2 Camera Sensor.
 
 ##### 
+
+##### Does Robin have a fingerprint sensor? If so where is it?
+
+> The Robin does include a fingerprint sensor. It is located in the power button on the side of the device
+
+#####
