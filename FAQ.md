@@ -2,16 +2,16 @@
 
 ##Table of Contents:
 
-[Nextbit Company Questions](##Nextbit-Company-Questions)
+[Nextbit Company Questions](#faq1)
 
-[Software Questions](##Software-Questions)
+[Software Questions](#faq2)
 
-[Hardware Questions](##Hardware-Questions)
+[Hardware Questions](#faq3)
 
 
 ***
 
-##Nextbit-Company-Questions
+##<a name="faq1"></a>Nextbit-Company-Questions
 
 ##### Where will Robin be available?
 
@@ -50,7 +50,7 @@
 
 ***
 
-##Software-Questions
+##<a name="faq2"></a>Software-Questions
 
 ***
 
@@ -104,7 +104,7 @@
 
 ***
 
-##Hardware-Questions
+##<a name="faq3"></a>Hardware-Questions
 
 ##### Does Robin have wireless battery charging?
 
