@@ -94,4 +94,8 @@
 
 > The Robin does include a fingerprint sensor. It is located in the power button on the side of the device
 
-#####
+##### Will Robin support T-Mobile's Band 12 VoLTE certification?
+
+> The Robin plans on certifying VoLTE for Band 12.
+
+##### 
