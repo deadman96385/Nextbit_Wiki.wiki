@@ -98,7 +98,7 @@
 
 > The Robin plans on certifying VoLTE for Band 12.
 
-##### Is the 100GB cloud storage tied to the phone an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
+##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
 
 > Your cloud storage is tied to your Google account. If someone else uses the phone, they'll need to sign up for a new account and get cloud storage for that account.
 
