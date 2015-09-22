@@ -84,4 +84,8 @@
 
 > The Robin does not support the US carrier Sprint so there will never be official support for it.
 
+##### What is the actual camera sensor used for the rear-facing camera?
+
+>The rear-facing camera houses a Samsung 3M2 ISOCELL CMOS 13MP f/2.2 Camera Sensor.
+
 ##### 
