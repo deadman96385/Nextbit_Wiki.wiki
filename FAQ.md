@@ -1,5 +1,18 @@
 # FAQ for Nextbit's Robin
 
+##Table of Contents:
+
+[Nextbit Company Questions](##Nextbit-Company-Questions)
+
+[Software Questions](##Software-Questions)
+
+[Hardware Questions](##Hardware-Questions)
+
+
+***
+
+##Nextbit-Company-Questions
+
 ##### Where will Robin be available?
 
 > Here is [a map](https://goo.gl/qoJ7sa) to view where Robin will be available.
@@ -8,19 +21,9 @@
 
 > At Nextbit they're working hard to make Robin more widely available; stay tuned.
 
-##### What mobile networks will support Robin?
-
-> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
-
->In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
-
 ##### What warranties apply to the phone?
 
-> Robin is covered by a 1-year warranty, that covers everything including manufacturing defects! The only thing it doesn't cover is physical damage 
-
-##### Will rooting or flashing another ROM void my warranty?
-
-> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
+> Robin is covered by a 1-year warranty, that covers everything including manufacturing defects! The only thing it doesn't cover is physical damage.
 
 ##### What will happen when Nextbit reaches their goal on KS?
 
@@ -32,6 +35,34 @@
 - If we reach $1M, a Quick Charger will be added to the package. **Done!** :+1:
 - If we reach $1.25M, a [T-Shirt](http://s13.postimg.org/6q7s7fwrr/edd362d57589f3ef2841cb22edd592f4_original.jpg) will be added to the package.
 - If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB. 
+
+##### How long will you be supporting Robin (Android updates, security patches...)?
+
+> The plan is to offer support for at least 2 years.
+
+##### How will warranty/customer service work?
+
+> You will have 1 year warranty that covers manufacturing defects (already said above)
+
+> There will have three service centers in US, Europe and Asia.
+
+
+
+***
+
+##Software-Questions
+
+***
+
+##### What mobile networks will support Robin?
+
+> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
+
+>In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
+
+##### Will rooting or flashing another ROM void my warranty?
+
+> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
 
 ##### Will uploads/downloads to/from the cloud drain my battery or data plan?
 
@@ -47,10 +78,6 @@
 
 > As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
 
-##### How long will you be supporting Robin (Android updates, security patches...)?
-
-> The plan is to offer support for at least 2 years.
-
 ##### Can I use my own machine for my cloud?
 
 > We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use butt to let you exceed all of the specs of your device, it doesn't have to be our butt!
@@ -60,23 +87,26 @@
 > We use Google Auth for your login in our cloud, so we will never store your password, and it offers two-factor authentication too.
 
 ##### How will the cloud integration "play nice" with the other ROMs?
+
 > As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
 
 ##### Is the phone protected from Stagefright vulnerability out of the box?
 
 > Yes.
 
-##### How will warranty/customer service work?
-
-> You will have 1 year warranty that covers manufacturing defects (already said above)
-
-> There will have three service centers in US, Europe and Asia.
-
 ##### Does Robin have "Tap to wake" feature?
 
 > No. For locking/unlocking use the power button.
 
-##### What about wireless battery charging?
+##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
+
+> Your cloud storage is tied to your Google account. If someone else uses the phone, they'll need to sign up for a new account and get cloud storage for that account.
+
+***
+
+##Hardware-Questions
+
+##### Does Robin have wireless battery charging?
 
 > Robin doesn´t have wireless charging, but does support Qualcomm Quick-Charge 2.0, along with USB Type C.
 
@@ -88,8 +118,6 @@
 
 >The rear-facing camera houses a Samsung 3M2 ISOCELL CMOS 13MP f/2.2 Camera Sensor.
 
-##### 
-
 ##### Does Robin have a fingerprint sensor? If so where is it?
 
 > The Robin does include a fingerprint sensor. It is located in the power button on the side of the device
@@ -98,8 +126,5 @@
 
 > The Robin plans on certifying VoLTE for Band 12.
 
-##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
-
-> Your cloud storage is tied to your Google account. If someone else uses the phone, they'll need to sign up for a new account and get cloud storage for that account.
-
-#####
+##### 
+***
