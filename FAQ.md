@@ -60,6 +60,10 @@
 
 > Robin is prepared to not to consume extra battery and data, but you can change Online storage settings depending on your needs.
 
+##### Is Nextbit using their own data center to hold the 100gb of cloud storage?
+
+> No, we are using Amazon Web Services (AWS) to provide 100gb cloud storage with every Robin.
+
 ##### Can I use my own machine for my cloud?
 
 > We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use butt to let you exceed all of the specs of your device, it doesn't have to be our butt!
