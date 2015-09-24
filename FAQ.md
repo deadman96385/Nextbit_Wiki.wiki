@@ -56,6 +56,14 @@
 
 ##<a name="faq6"></a>Store Questions
 
+##### Will Nextbit have any physical store? 
+
+> Nope, Robin and its accesories will only be sold at Nextbit's online store (It's not online yet)
+
+##### When will cases be able to be bought?
+
+> They will be selling in January, when Robin starts shipping!
+
 ***
 
 ##<a name="faq2"></a>Nextbit Cloud Questions
