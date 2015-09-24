@@ -157,7 +157,7 @@
 
 ##### What US Carriers does Robin Support
 
-> There are two versions of the Robin the first one supports GSM carriers which include T-Mobile and AT&T. The second one is a CDMA variant which supports Verizon.
+> There are two versions of the Robin the first one supports GSM carriers which include T-Mobile and AT&T. The second one is a CDMA variant which supports Verizon and Sprint.
 
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification?
 
@@ -165,6 +165,6 @@
 
 ##### Does the Robin support Google FI?
 
-> The Robin does not support the US carrier Sprint so there will never be official support for it.
+> Nextbit currently does not have plans to support Google Fi.
 
 ***
