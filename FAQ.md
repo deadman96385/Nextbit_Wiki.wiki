@@ -162,15 +162,15 @@
 ##### What are the supported frequency/LTE bands for both GSM (T-Mobile/AT&T) and CDMA (Verizon/Sprint) versions?
 
 >GSM Version (for AT&T and TMobile networks in the US; best choice for all international backers including Canada)
->>GSM: 850/900/1800/1900
->>HSPA: 850/900/1700/1800/1900/2100
->>LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
+-GSM: 850/900/1800/1900
+-HSPA: 850/900/1700/1800/1900/2100
+-LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
 
 >CDMA Version (for Sprint and Verizon networks in the US)
->>CDMA: 800/1900
->>GSM: 850/900/1800/1900
->>HSPA: 1700/1800/1900/2100
->>LTE Bands: 1/2/3/4/7/13/20/25/26/41
+-CDMA: 800/1900
+-GSM: 850/900/1800/1900
+-HSPA: 1700/1800/1900/2100
+-LTE Bands: 1/2/3/4/7/13/20/25/26/41
 
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification?
 
