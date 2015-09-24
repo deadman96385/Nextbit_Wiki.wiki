@@ -4,11 +4,13 @@
 
 [Nextbit Company Questions](#faq1)
 
-[Software Questions](#faq2)
+[Nextbit Cloud Questions](#faq2)
 
-[Hardware Questions](#faq3)
+[Software Questions](#faq3)
 
-[Mobile Network Questions](#faq4)
+[Hardware Questions](#faq4)
+
+[Mobile Network Questions](#faq5)
 
 ***
 
@@ -50,32 +52,13 @@
 
 ***
 
-##<a name="faq2"></a>Software Questions
-
-
-##### What mobile networks will support Robin?
-
-> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
-
->In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
-
-##### Will rooting or flashing another ROM void my warranty?
-
-> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
+##<a name="faq2"></a>Nextbit Cloud Questions
 
 ##### Will uploads/downloads to/from the cloud drain my battery or data plan?
 
 > No if you don't want it to. By default, Robin is configured to only back up data and less used apps when you are plugged into a power source and connected to WiFi.
 
 > Robin is prepared to not to consume extra battery and data, but you can change Online storage settings depending on your needs.
-
-##### Does Robin record in 4K video?
-
-> Yep! Although there was some confusion in the beginning, Robin is able to record 4K video!
-
-##### Can I get root access?
-
-> As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
 
 ##### Can I use my own machine for my cloud?
 
@@ -89,6 +72,34 @@
 
 > As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
 
+##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
+
+> Your cloud storage is tied to your Google account. If someone else uses the phone, they'll need to sign up for a new account and get cloud storage for that account.
+
+
+***
+
+##<a name="faq3"></a>Software Questions
+
+
+##### What mobile networks will support Robin?
+
+> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
+
+>In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
+
+##### Will rooting or flashing another ROM void my warranty?
+
+> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
+
+##### Does Robin record in 4K video?
+
+> Yep! Although there was some confusion in the beginning, Robin is able to record 4K video!
+
+##### Can I get root access?
+
+> As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
+
 ##### Is the phone protected from Stagefright vulnerability out of the box?
 
 > Yes.
@@ -97,13 +108,9 @@
 
 > No. For locking/unlocking use the power button.
 
-##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
-
-> Your cloud storage is tied to your Google account. If someone else uses the phone, they'll need to sign up for a new account and get cloud storage for that account.
-
 ***
 
-##<a name="faq3"></a>Hardware Questions
+##<a name="faq4"></a>Hardware Questions
 
 
 ##### Does Robin have wireless battery charging?
@@ -145,7 +152,7 @@
 ***
 
 
-##<a name="faq4"></a>Mobile Network Questions
+##<a name="faq5"></a>Mobile Network Questions
 
 
 ##### What US Carriers does Robin Support
