@@ -166,7 +166,7 @@ GSM: 850/900/1800/1900
 HSPA: 850/900/1700/1800/1900/2100
 LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
 
->CDMA Version (for Sprint and Verizon networks in the US)>
+>CDMA Version (for Sprint and Verizon networks in the US)
 CDMA: 800/1900
 GSM: 850/900/1800/1900
 HSPA: 1700/1800/1900/2100
