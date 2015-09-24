@@ -4,6 +4,8 @@
 
 [Nextbit Company Questions](#faq1)
 
+[Store Questions](#faq6)
+
 [Nextbit Cloud Questions](#faq2)
 
 [Software Questions](#faq3)
@@ -49,6 +51,10 @@
 
 > There will have three service centers in US, Europe and Asia.
 
+
+***
+
+##<a name="faq6"></a>Store Questions
 
 ***
 
