@@ -104,7 +104,7 @@
 
 > Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
 
->In the US, Nextbit works with T-Mobile and AT&T. There is a Verizon-compatible version available you can get as well (out of stock at Kickstarter).
+>In the US, Robin works with T-Mobile and AT&T. There is a CDMA (Verizon and Sprint) version available you can get as well (out of stock at Kickstarter).
 
 ##### Will rooting or flashing another ROM void my warranty?
 
