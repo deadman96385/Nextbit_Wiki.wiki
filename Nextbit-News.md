@@ -13,4 +13,4 @@
 **Sept 17, 2015** Nextbit starts a contest to get a new color for a Limited version of the Robin! [#RobinColor](https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone/posts/1355999)
 
 **Sept 23 2015** Now, Robin has a [Sprint Compatible Version] 
-(https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone/posts/1361787?ref=backer_project_update)
+(https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone/posts/1361787?ref=backer_project_update), More great news for US Fans!
