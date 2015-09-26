@@ -100,12 +100,6 @@
 ##<a name="faq3"></a>Software Questions
 
 
-##### What mobile networks will support Robin?
-
-> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
-
->In the US, Robin works with T-Mobile and AT&T. There is a CDMA (Verizon and Sprint) version available you can get as well (out of stock at Kickstarter).
-
 ##### Will rooting or flashing another ROM void my warranty?
 
 > No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
@@ -175,16 +169,18 @@
 
 ##### What US Carriers does Robin Support
 
-> There are two versions of the Robin the first one supports GSM carriers which include T-Mobile and AT&T. The second one is a CDMA variant which supports Verizon and Sprint.
+> Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
+
+> There are two versions of the Robin the first one supports **GSM **carriers which include T-Mobile and AT&T. The second one is a **CDMA variant** which supports Verizon and Sprint (That version supports GSM networks too).
 
 ##### What are the supported frequency/LTE bands for both GSM (T-Mobile/AT&T) and CDMA (Verizon/Sprint) versions?
 
-> GSM Version (for AT&T and TMobile networks in the US; best choice for all international backers including Canada):
+> GSM Version:
 - GSM: 850/900/1800/1900
 - HSPA: 850/900/1700/1800/1900/2100
 - LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
 
-> CDMA Version (for Sprint and Verizon networks in the US):
+> CDMA Version:
 - CDMA: 800/1900
 - GSM: 850/900/1800/1900
 - HSPA: 1700/1800/1900/2100
