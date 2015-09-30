@@ -108,6 +108,10 @@
 
 > Yep! Although there was some confusion in the beginning, Robin is able to record 4K video!
 
+##### Does the Robin support Camera2 API?
+
+> No, it does not support it. However, we are fine-tuning the camera to bring out the best optimization in the hardware!
+
 ##### Can I get root access?
 
 > As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
