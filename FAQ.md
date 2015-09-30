@@ -186,9 +186,9 @@
 - HSPA: 1700/1800/1900/2100
 - LTE Bands: 1/2/3/4/7/13/20/25/26/41
 
-##### Will Robin support T-Mobile's Band 12 VoLTE certification?
+##### Will Robin support T-Mobile's Band 12 VoLTE certification? If so, will it be out of the box or will it be added in the future?
 
-> The Robin plans on certifying VoLTE for Band 12.
+> The Robin plans on certifying VoLTE for Band 12. Going through T-Mobile's "Non-Stock Certification", the Robin will be certfied out of the box. 
 
 ##### Does the Robin support Google FI?
 
