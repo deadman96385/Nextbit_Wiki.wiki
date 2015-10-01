@@ -80,7 +80,7 @@
 
 ##### Can I use my own machine for my cloud?
 
-> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use butt to let you exceed all of the specs of your device, it doesn't have to be our cloud!
+> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use the cloud to let you exceed all of the specs of your device, it doesn't have to be our cloud!
 
 ##### What about cloud security?
 
