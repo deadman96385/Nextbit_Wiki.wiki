@@ -16,3 +16,5 @@
 (https://www.kickstarter.com/projects/nextbit/robin-the-smarter-smartphone/posts/1361787?ref=backer_project_update), More great news for US Fans!
 
 **Sept 25, 2015** $1.25M strecht goal reached! Now t-shirts will be added to the package with the Robin and the QuickCharger! See pictures of them at the gallery! 
+
+**Oct 1, 2015** Kickstarter campaign ended! Time of hype has just started! 
