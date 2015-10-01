@@ -11,7 +11,7 @@
 | Front-Facing Camera      | 5MP | Same as GSM |
 | Battery |2680 mAh | Same as GSM |
 | Speakers |Dual front facing stereo speakers and dual amplifiers | Same as GSM |
-| FingerPrint Scanner | Yes | Same as GSM |
+| FingerPrint Scanner | Yes, In power button | Same as GSM |
 | NFC | Yes | Same as GSM |
 | Quick charging | Qualcomm Quickcharge 2.0 | Same as GSM |
 | Bluetooth |4.0 LE | Same as GSM |
