@@ -192,7 +192,7 @@
 
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification? If so, will it be out of the box or will it be added in the future?
 
-> Team plans on certifying VoLTE for Band 12. Going through T-Mobile's "Non-Stock Certification", the Robin will be certfied out of the box. 
+> Nextbit plans on certifying VoLTE for Band 12. Going through T-Mobile's "Non-Stock Certification", the Robin will be certfied out of the box. 
 
 ##### Does the Robin support Google FI?
 
