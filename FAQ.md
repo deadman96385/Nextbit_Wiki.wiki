@@ -59,7 +59,7 @@
 ##### Will Nextbit have any physical store? 
 
 > Nope, Robin and its accesories will only be sold at Nextbit's online store (It's not online yet)
-> Pre-orders starting online in October. 
+> Online Pre-orders will start in October. 
 
 ##### When will cases be able to be bought?
 
