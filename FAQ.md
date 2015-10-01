@@ -20,9 +20,9 @@
 
 ##### Where will Robin be available?
 
-> Here is [a map](https://goo.gl/qoJ7sa) to view where Robin will be available.
+> Here is a [map of where Robin will ship](https://goo.gl/qoJ7sa).
 
-> Robin will ship to: US, UK, Canada, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Iceland, India, Japan, Norway, Switzerland, Hong Kong, Indonesia, Malaysia, Singapore, Thailand, Taiwan, Australia and New Zealand.
+> Robin will ship to: Australia, Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Italy, Japan, Latvia, Lithuania, Luxembourg, Malaysia, Malta, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Singapore, Slovakia, Slovenia, Spain, Sweden, Switzerland, Taiwan, Thailand, UK, and US.
 
 > At Nextbit they're working hard to make Robin more widely available; stay tuned.
 
