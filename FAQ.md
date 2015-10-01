@@ -32,14 +32,14 @@
 
 ##### What will happen when Nextbit reaches their goal on KS?
 
-> When we reach our goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends on October 1, 2015).
+> When Nextbit reach its goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends on October 1, 2015)-FINISHED
 
-> After the campaign is over, we will keep building the foundations of an awesome community for fans and future users. We will engage with you online and offline - stay in touch :)
+> After the campaign is over, Team will keep building the foundations of an awesome community for fans and future users. They will engage with you online and offline - stay in touch :)
 
->Also, we have added stretch goals, with "prizes" to all our backers:
-- If we reach $1M, a Quick Charger will be added to the package. **Done!** :+1:
-- If we reach $1.25M, a [T-Shirt](http://s13.postimg.org/6q7s7fwrr/edd362d57589f3ef2841cb22edd592f4_original.jpg) will be added to the package. **Reached too!** :+1: 
-- If we reach $1.5M, all backers will have 129GB of cloud storage instead of 100GB. 
+>Also, they have added stretch goals, with "prizes" to all their backers:
+- If $1m reached, a Quick Charger will be added to the package. **Done!** :+1:
+- If kickstarter project reaches $1.25M, a [T-Shirt](http://s13.postimg.org/6q7s7fwrr/edd362d57589f3ef2841cb22edd592f4_original.jpg) will be added to the package. **Reached too!** :+1: 
+- If it reaches $1.5M, all backers will have 129GB of cloud storage instead of 100GB. Not reached.. :(
 
 ##### How long will you be supporting Robin (Android updates, security patches...)?
 
@@ -59,6 +59,7 @@
 ##### Will Nextbit have any physical store? 
 
 > Nope, Robin and its accesories will only be sold at Nextbit's online store (It's not online yet)
+> Pre-orders starting online in October. 
 
 ##### When will cases be able to be bought?
 
@@ -76,19 +77,19 @@
 
 ##### Is Nextbit using their own data center to hold the 100gb of cloud storage?
 
-> No, we are using Amazon Web Services (AWS) to provide 100gb cloud storage with every Robin.
+> No, they are using Amazon Web Services (AWS) to provide 100gb cloud storage with every Robin.
 
 ##### Can I use my own machine for my cloud?
 
-> We can't promise anything yet, but it is something we are doing very early investigations of. Our goal is to use the cloud to let you exceed all of the specs of your device, it doesn't have to be our cloud!
+> They can't promise anything yet, but it is something they are doing very early investigations of. Their goal is to use the cloud to let you exceed all of the specs of your device, it doesn't have to be their cloud! (Seen in reddit AMA) 
 
 ##### What about cloud security?
 
-> We use Google Auth for your login in our cloud, so we will never store your password, and it offers two-factor authentication too.
+> They use Google Auth for your login in our cloud, so your password will be never stored, and it offers two-factor authentication too.
 
 ##### How will the cloud integration "play nice" with the other ROMs?
 
-> As when you load a ROM it wipes the system, so our SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
+> As when you load a ROM it wipes the system, so Nextbit's SW is no longer on it. Robin's cloud features will only work with the ROM that ships on the device.
 
 ##### Is the 100GB cloud storage tied to the phone or an account? Also what happens if someone else is using the phone. Does that mean I lose my cloud storage and they get it?
 
@@ -110,7 +111,7 @@
 
 ##### Does the Robin support Camera2 API?
 
-> No, it does not support it. However, we are fine-tuning the camera to bring out the best optimization in the hardware!
+> No, it does not support it. However, team developers are fine-tuning the camera to bring out the best optimization in the hardware!
 
 ##### Can I get root access?
 
