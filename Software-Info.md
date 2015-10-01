@@ -1,3 +1,3 @@
-Robin Android ROM is based on AOSP-Stock Google Android. 
-It is combined with the cloud, as Robin is the first cloud-smartphone. It automatically and intelligently back your data and less used apps up to the cloud, getting so free offline storage on your device. By default, it only backs up when plugged into a power source and connected to a WiFi network, to avoid over-consuming data and battery. 
+Robin's Android ROM is based on AOSP-Stock Google Android. 
+It is combined with the cloud, as the Robin is the first cloud-smartphone. It automatically and intelligently backs your data and less used apps up to the cloud, making mkre free offline storage on your device. By default, it only backs up when plugged into a power source and connected to a WiFi network, to avoid over-consuming data and battery. 
 Robin supports USB Tethering
