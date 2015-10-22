@@ -1,4 +1,4 @@
-| Robin        | GSM Variant     |    CDMA Variant    |       
+| Robin        | GSMA Variant     |    CDMA Variant    |       
 | ------------- |:---------------------:|:---------------------:|
 | CPU      | Qualcomm® Snapdragon™ 808 | Same as GSM |
 | GPU      | Qualcomm® Adreno™ 418 GPU | Same as GSM |
@@ -21,7 +21,7 @@
 | USA Carrier Support |T-Mobile, AT&T| Sprint, Verizon |
 | Unlocked | Yes | Same as GSM |
 | CDMA frequency's| None | 800/1900 |
-| GSM frequency's | GSM 850/900/1800/1900| CDMA version won't support GSM networks frequencies|
+| GSM frequency's | GSM 850/900/1800/1900| Same as GSMA version|
 | HSPA frequency's | 850/900/1800/1900/2100| 1700/1800/1900/2100 |
 | LTE Band's | 1/2/3/4/5/7/8/12/17/20/28| 1/2/3/4/7/13/20/25/26/41 |
 
