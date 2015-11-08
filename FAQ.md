@@ -2,7 +2,7 @@
 
 ##Table of Contents:
 
-[Nextbit Company Questions](#faq1)
+[General Questions](#faq1)
 
 [Store Questions](#faq6)
 
@@ -16,7 +16,7 @@
 
 ***
 
-##<a name="faq1"></a>Nextbit Company Questions
+##<a name="faq1"></a>General Questions
 
 ##### Where will Robin be available?
 
