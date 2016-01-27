@@ -107,7 +107,7 @@
 
 ##### Does Robin record in 4K video?
 
-> Yep! Although there was some confusion in the beginning, Robin is able to record 4K video!
+> Yep! Robin supports 4k video recording!!
 
 ##### Does the Robin support Camera2 API?
 
