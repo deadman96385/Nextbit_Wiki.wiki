@@ -125,6 +125,9 @@ https://www.nextbit.com/collections/all
 
 > No. For locking/unlocking use the power button.
 
+#### Does Robin support USB-OTG?
+
+>No, Robin does not support USB-OTG
 ***
 
 ##<a name="faq4"></a>Hardware Questions
