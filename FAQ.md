@@ -22,7 +22,7 @@
 
 > Here is a [map of where Robin will ship](https://goo.gl/qoJ7sa).
 
-> Robin will ship to: Australia, Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Italy, Japan, Latvia, Lithuania, Luxembourg, Malaysia, Malta, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Singapore, Slovakia, Slovenia, Spain, Sweden, Switzerland, Taiwan, Thailand, UK, and US.
+> Robin will ship to: Australia, Austria, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Italy, Japan, Latvia, Lithuania, Malaysia, Malta, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Singapore, Slovakia, Slovenia, Spain, Sweden, Switzerland, Taiwan, Thailand, UK, and US.
 
 > At Nextbit they're working hard to make Robin more widely available; stay tuned.
 
@@ -32,9 +32,9 @@
 
 ##### What will happen when Nextbit reaches their goal on KS?
 
-> When Nextbit reach its goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends on October 1, 2015)-FINISHED
+> When Nextbit reaches its goal, an Android Revolution will start. You can expect exciting stretch goals and continued updates during the campaign (which ends on October 1, 2015)-FINISHED
 
-> After the campaign is over, Team will keep building the foundations of an awesome community for fans and future users. They will engage with you online and offline - stay in touch :)
+> After the campaign is over, Team will keep building the foundations of an awesome community for fans and future users. They will engage with you online and offline - FINISHED! http://community.nextbit.com/
 
 >Also, they have added stretch goals, with "prizes" to all their backers:
 - If $1m reached, a Quick Charger will be added to the package. **Done!** :+1:
@@ -58,12 +58,12 @@
 
 ##### Will Nextbit have any physical store? 
 
-> Nope, Robin and its accesories will only be sold at Nextbit's online store (It's not online yet)
-> Online Pre-orders will start in October. 
+> Nope, Robin and its accesories will only be sold at Nextbit's online store @ https://www.nextbit.com/collections/all
 
 ##### When will cases be able to be bought?
 
-> They will be selling in January, when Robin starts shipping!
+> They are selling online @ 
+https://www.nextbit.com/collections/all
 
 ***
 
@@ -103,7 +103,7 @@
 
 ##### Will rooting or flashing another ROM void my warranty?
 
-> No! As Robin comes with an unlocked bootloader and open source drivers, you can load your favorite ROM and Nextbit will still cover your phone.
+> No! As Robin comes with an unlockable bootloader and open source drivers, you can load your favourite ROM and Nextbit will still cover your phone.
 
 ##### Does Robin record in 4K video?
 
@@ -111,7 +111,7 @@
 
 ##### Does the Robin support Camera2 API?
 
-> No, it does not support it. However, team developers are fine-tuning the camera to bring out the best optimization in the hardware!
+> No, it does not support it. However, team developers are fine-tuning the camera to bring out the best optimisation in the hardware!
 
 ##### Can I get root access?
 
@@ -156,7 +156,7 @@
 
 ##### How big is the battery on the Robin?
 
-> It has a 2680 mAh battery
+> It has a 2680 mAH battery
 
 ##### How big is the screen on the Robin
 
@@ -176,7 +176,6 @@
 
 > Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
 
-> There are two versions of the Robin the first one supports **GSM **carriers which include T-Mobile and AT&T. The second one is a **CDMA variant** which supports Verizon and Sprint (That version supports GSM networks too).
 
 ##### What are the supported frequency/LTE bands for both GSM (T-Mobile/AT&T) and CDMA (Verizon/Sprint) versions?
 
@@ -185,10 +184,6 @@
 - HSPA: 850/900/1700/1800/1900/2100
 - LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
 
-> CDMA Version:
-- CDMA: 800/1900
-- HSPA: 1700/1800/1900/2100
-- LTE Bands: 1/2/3/4/7/13/20/25/26/41
 
 ##### Will Robin support T-Mobile's Band 12 VoLTE certification? If so, will it be out of the box or will it be added in the future?
 
