@@ -22,3 +22,7 @@
 **Oct 21, 2015** Robin pre-orders go out at Nextbit.com! Shipping in Feb, 2016!
 
 **Jan 15, 2016** Robin pre-orders finish up on Nextbit.com! Estore opening sometime in February! 
+
+**Feb 18, 2016** Estore opens on nextbit.com !
+
+**Feb 18, 2016** Community forums now open at community.nextbit.com !
