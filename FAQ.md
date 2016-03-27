@@ -180,9 +180,8 @@ https://www.nextbit.com/collections/all
 > Robin is unlocked, so if your SIM is compatible with an unlocked phone, then you're golden. Robin is fully compatible with the networks in most countries it is shipped to. Certain supported may networks vary by location.
 
 
-##### What are the supported frequency/LTE bands for both GSM (T-Mobile/AT&T) and CDMA (Verizon/Sprint) versions?
+##### What are the supported frequency/LTE bands for GSM (T-Mobile/AT&T)?
 
-> GSM Version:
 - GSM: 850/900/1800/1900
 - HSPA: 850/900/1700/1800/1900/2100
 - LTE Bands: 1/2/3/4/5/7/8/12/17/20/28
