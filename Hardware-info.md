@@ -16,7 +16,8 @@
 | Bluetooth |4.0 LE || WiFi |A/B/G/N/AC | 
 | Dimensions |149mm x 72mm x 7mm | 
 | Weight: Approx. |150g | 
-| USA Carrier Support |T-Mobile, AT&T| 
+| USA Carrier Support |T-Mobile, AT&T, Other GSM Carriers.| 
+| International Support| Yes. Check www.WillMyPhoneWork.net to check if bands match |
 | Unlocked | Yes | 
 | GSM frequency's | GSM 850/900/1800/1900| 
 | HSPA frequency's | 850/900/1800/1900/2100| 
