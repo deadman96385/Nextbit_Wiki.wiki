@@ -1,4 +1,4 @@
-| Robin        | GSMA Variant     |   
+| Robin        | GSM Variant     |   
 | ------------- |:---------------------:|
 | CPU      | Qualcomm® Snapdragon™ 808 |
 | GPU      | Qualcomm® Adreno™ 418 GPU | 
