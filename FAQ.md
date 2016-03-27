@@ -115,7 +115,7 @@ https://www.nextbit.com/collections/all
 
 ##### Can I get root access?
 
-> As Robin comes with an unlocked bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
+> As Robin comes with an unlockable bootloader, yes, you can do whatever you want, but it won't be rooted out of the box.
 
 ##### Is the phone protected from Stagefright vulnerability out of the box?
 
