@@ -1,5 +1,7 @@
 ## This page contains all factory images to date for the Nextbit Robin.
 
+If you wanna know what's changed in each version check the [OTA Changelogs](https://github.com/deadman96385/Nextbit_Wiki/wiki/OTA-Changelogs) page.
+
 To flash a factory image make sure you have the Nextbit Robin [drivers](https://drive.google.com/file/d/0B7_Lpp5Iqj6wT2cwRkVBS2pOT1k/view) installed on your computer if you're on windows, and that the bootloader on the phone is unlocked.
 
 | Release Date | Android Version | Android Security Patch Level | Build Number |
