@@ -24,3 +24,5 @@
 **Feb 18, 2016** Estore opens on nextbit.com !
 
 **Feb 18, 2016** Community forums now open at community.nextbit.com !
+
+**April 27, 2016** Nextbit released the April update (build 00WW_1_290) with Android 6.0.1 and quite a few improvements to performance and audio!
