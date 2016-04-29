@@ -1,3 +1,8 @@
-**3/21/2016** Android 6.0 Build [00WW_1_19F](https://drive.google.com/file/d/0B7_Lpp5Iqj6wU3BQWE9zdmFVVFE/view) 
+## This page contains all factory images to date for the Nextbit Robin.
 
-**4/27/2016** Android 6.0.1 Build [00WW_1_290](https://drive.google.com/file/d/0B7_Lpp5Iqj6wT0N3WWo5dmpZZnc/view)
+To flash a factory image, make sure you have the Nextbit Robin [drivers](https://drive.google.com/file/d/0B7_Lpp5Iqj6wT2cwRkVBS2pOT1k/view) installed on your computer if you're on windows, and that the bootloader on the phone is unlocked.
+
+| Release Date | Android Version | Build Number |
+| --- | --- | --- |
+| **3/21/2016** | Android 6.0 | [00WW_1_19F](https://drive.google.com/file/d/0B7_Lpp5Iqj6wU3BQWE9zdmFVVFE/view) | 
+| **4/27/2016** | Android 6.0.1 | [00WW_1_290](https://drive.google.com/file/d/0B7_Lpp5Iqj6wT0N3WWo5dmpZZnc/view) |
