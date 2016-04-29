@@ -30,3 +30,5 @@
 **Mar 21, 2016** Nextbit released the March update (build 00WW_1_19F)
 
 **Apr 27, 2016** Nextbit released the April update (build 00WW_1_290) with Android 6.0.1 and quite a few improvements to performance and audio!
+
+**Apr 27, 2016** Nextbit announced a partnership with AIAIAI to offer custom TMA-2 headphones for the Robin on sale at the [Nextbit Store](https://www.nextbit.com/collections/all/products/aiaiai-headphones?variant=16549144005).
