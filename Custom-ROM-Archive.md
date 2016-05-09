@@ -1,6 +1,6 @@
 ## This page will try to keep an up to date list of all custom ROM offerings available for the Robin.
 
-**If you wanna delve into the world of custom ROMs and aren't sure how take a look at the Getting Started With Custom ROMs page.**
+**If you wanna delve into the world of custom ROMs and aren't sure how take a look at the [Getting Started With Custom ROMs](https://github.com/deadman96385/Nextbit_Wiki/wiki/Getting-Started-With-Custom-ROMs) page.**
 
 | ROM Name | Android Version | Security Patch Level | Release Schedule | Source | Download |
 | --- | --- | --- | --- | --- | --- |
