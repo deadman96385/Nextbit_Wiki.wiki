@@ -4,5 +4,11 @@
 
 | ROM Name | Android Version | Security Patch Level | Release Schedule | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| CyanogenMod | 6.0.1 | May 1st, 2016 | Nightly | [Source](https://github.com/CyanogenMod) | [Download](http://get.cm/?device=ether)
-| AICP | 6.0.1 | May 1st, 2016 | Nightly | [Source](https://github.com/AICP) | [Download](http://dwnld.aicp-rom.com/?device=ether)
+| ![alt text][cyan] | 6.0.1 | May 1st, 2016 | Nightly | [Source](https://github.com/CyanogenMod) | [Download](http://get.cm/?device=ether)
+| ![alt text][aicp] | 6.0.1 | May 1st, 2016 | Nightly | [Source](https://github.com/AICP) | [Download](http://dwnld.aicp-rom.com/?device=ether)
+
+
+
+
+[cyan]: http://cyanogenmod.org/wp-content/themes/cyanogenmodv3/images/logo.png "CyanogenMod"
+[aicp]: http://aicp-rom.com/content/images/logo.png "AICP"
