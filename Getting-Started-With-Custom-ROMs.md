@@ -12,7 +12,8 @@
 That should be it! You should now have functioning ADB and fastboot on Ubuntu.
 
 ## Unlocking the bootloader
-**Warning: Unlocking the bootloader will result in all of your data being wiped. Please back everything up before proceeding** 
+**Warning: Unlocking the bootloader will result in all of your data being wiped. Please back everything up before proceeding**.
+
 If you're all ready to go and have everything backed up just simply reboot your phone holding volume down+power and once you're in the bootloader type this into your console/terminal and follow the on screen instructions.
 
       fastboot oem unlock
